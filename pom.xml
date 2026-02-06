@@ -43,7 +43,7 @@
 	</issueManagement>
 
 	<properties>
-		<jpmml-transpiler.version>1.5.0</jpmml-transpiler.version>
+		<jpmml-transpiler.version>1.5.1</jpmml-transpiler.version>
 		<project.build.outputTimestamp>2026-01-17T08:10:40Z</project.build.outputTimestamp>
 	</properties>
 
